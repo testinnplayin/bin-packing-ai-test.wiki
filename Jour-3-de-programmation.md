@@ -4,7 +4,7 @@ J'ai commencé sur les tests.
 
 J'ai demandé en premier temps : `Please add Jest to this project with the correct configuration to be used with TypeScript`
 
-Il a mis en place la configuration pour faire les tests Jest. Ce n'était pas trop mal, mais il a complexifié le fichier de configuration et n'a pas malheureusement vu qu'on va compiler nos fichiers 'back' dans un dossier `dist`que l'agent lui-même avait conseillé à créer.
+Il a mis en place la configuration pour faire les tests Jest. Ce n'était pas trop mal, mais il a complexifié le fichier de configuration et n'a pas malheureusement vu qu'on va compiler nos fichiers 'back' dans un dossier `dist`que l'agent lui-même avait conseillé de créer.
 
 Il se peut que c'est parce que j'ai perdu l'historique du premier jour en partie mais j'espérais qu'il allait regarder le `package.json` pour comprendre ça. Par contre, ce n'est pas très grave !
 
