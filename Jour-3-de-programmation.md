@@ -30,11 +30,12 @@ On a modifié ce cas non seulement dans l'algorithme mais aussi dans le test.
 
 `@firstFit.ts lines 28 to 30 allow pushing an item that is larger than the binCapacity provided, please fix this and update the test lines 38 to 50 in @firstFit.test.ts`
 
-Ma demande était un petit peu floue : si je codais moi-même, j'aurais mis item <= binCapacity, mais l'agent a bien compris la demande.
+Ma demande était un petit peu floue : si je codais par moi-même, j'aurais mis item <= binCapacity, mais l'agent a bien compris la demande.
 
 On avait modifié le test qui testait la mise en container d'éléments trop gros alors on l'a rajouté après.
 
-`Please add a test after the test lines 38 to 50 in @firstFit.test.ts that tests that you cannot add items with too large a capacity
+`Please add a test after the test lines 38 to 50 in @firstFit.test.ts that tests that you cannot add items with too large a capacity`
+
 `An empty array is expected`
 
 J'avais créé un bogue il y a deux jours que je n'avais pas vu. J'ai vu que les tests ne fonctionnaient pas tous, alors, comme j'avais presque atteint une heure, j'ai demandé à l'agent :
