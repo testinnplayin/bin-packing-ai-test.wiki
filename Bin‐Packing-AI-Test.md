@@ -43,7 +43,7 @@ After first doing the algorithms themselves, Jest tests were added. Some bugs we
 
 By this time, I ran out of content available in the free tier. Running out of time, I could not deploy the project on a dedicated GitHub page or to add tests to the Vue front-end, nor to polish up some of the front-end UX.
 
-Total time spent on the coding with Cursor: 7 hours spread out 1 hour per day.
+Total time spent on the coding with Cursor: 6 hours spread out 1 hour per day. Additional time was spent on writing notes and curating them (no AI).
 
 ## Obstacles encountered
 
@@ -65,7 +65,7 @@ The agent is very good for configuration aspects of the project and I feel it co
 
 I also appreciated that the agent can be trained. I did some minor training, for example, I explained to it that you cannot have an item with too-large of a capacity placed in a bin and it was able to 'keep that in mind' for the rest of the application's evolution.
 
-Finally, since the agent can make things go faster, I see a tool like Cursor as a creativity deblocker. I have put off a lot of projects from lack of time, for example.
+Finally, since the agent can make things go faster, I see a tool like Cursor as a creativity unblocker. I have put off a lot of projects from lack of time, for example.
 
 ## Things I liked less
 
