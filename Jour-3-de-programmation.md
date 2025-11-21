@@ -10,7 +10,7 @@ Il se peut que c'est parce que j'ai perdu l'historique du premier jour en partie
 
 En utilisant ce que je sais sur le contexte, j'ai demandé à Cursor de créer un fichier de test qui allait être utilisé pour le firstFit algorithm.
 
-`Please make a test file for @firstFit.ts in the tests folder, call it firstFit.test.ts
+`Please make a test file for @firstFit.ts in the tests folder, call it firstFit.test.ts`
 
 `This file should be configured to work with the Jest configuration previously made so update @jest.config.js if required`
 
